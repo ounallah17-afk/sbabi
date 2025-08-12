@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dar El Cap</title>
+    <title>Dar El Cap - BonPlan Tunisie</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="wrapper">
+        <nav class="nav">
+            <div class="nav-logo">
+                <p>BonPlan Tunisie</p>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="Acceuil.html" class="link">Acceuil</a></li>
+                    <li><a href="sejours.html" class="link active">Séjour en Tunisie</a></li>
+                    <li><a href="plan.html" class="link">Plan</a></li>
+                    <li><a href="qui.html" class="link">Qui sommes-nous?</a></li>
+                </ul>
+            </div>
+            <div class="nav-button">
+                <button class="btn white-btn" id="loginBtn" onclick="login()">Sign In</button>
+                <button class="btn" id="registerBtn" onclick="register()">Sign Up</button>
+            </div>
+            <div class="nav-menu-btn">
+                <i class="bx bx-menu" onclick="myMenuFunction()"></i>
+            </div>
+        </nav>
+    
+            <div class="property-detail-container">
+            <div class="property-header">
+                <h1>Dar El Cap</h1>
+                <div class="property-info">
+                    <p><strong>Capacité:</strong> 10 Personnes</p>
+                    <p><strong>Prix:</strong> à partir de 1000 TND</p>
+                </div>
+            </div>
+
+            <div class="property-description">
+                <p>Dar El Cap est une résidence luxueuse qui allie confort et élégance dans un cadre idyllique. Cette magnifique villa se compose de quatre chambres spacieuses, chaque chambre est un havre de paix, équipé de meubles haut de gamme. La villa est disponible pour location en entier pour votre séjour en famille ou pour vos événements.</p>
+                
+                <p>La pièce maîtresse de cette propriété est sans aucun doute la piscine à débordement, offrant une vue imprenable sur la mer. Plongez dans ses eaux rafraîchissantes tout en admirant le paysage environnant, créant des souvenirs inoubliables.</p>
+                
+                <p>Pour les amateurs de remise en forme, vous pourrez maintenir votre routine d'entraînement, une salle de sport est à votre disposition.</p>
+                
+                <p>Cette villa est bien plus qu'une simple résidence, c'est une expérience de luxe et de confort absolu, où chaque détail a été soigneusement pensé pour vous offrir un séjour exceptionnel.</p>
+            </div>
+            
+            <div class="property-gallery">
+                <img src="dar-el-cap.jpg" alt="Dar El Cap - Vue principale" class="fade-in">
+                <img src="dar-el-cap (1).jpg" alt="Dar El Cap - Vue extérieure" class="fade-in">
+                <img src="dar-elcap-3.jpg" alt="Dar El Cap - Intérieur" class="fade-in">
+                <img src="dar-elcap-4.jpg" alt="Dar El Cap - Piscine" class="fade-in">
+            </div>
+            <div class="property-features">
+                <div class="amenities">
+                    <h2>Équipements de la maison</h2>
+                    <ul>
+                        <li><i class="bx bx-mountain"></i> En Montagne</li>
+                        <li><i class="bx bx-swim"></i> Piscine</li>
+                        <li><i class="bx bx-spa"></i> Spa</li>
+                        <li><i class="bx bx-coffee"></i> Petit-déjeuner</li>
+                    </ul>
+                </div>
+                
+                <div class="advantages">
+                    <h2>Avantages de la maison</h2>
+                    <ul>
+                        <li><i class="bx bx-check"></i> Située sur une montagne avec vue panoramique</li>
+                        <li><i class="bx bx-check"></i> À 10 minutes à pied de la plage</li>
+                        <li><i class="bx bx-check"></i> Baignoire luxueuse dans chaque chambre</li>
+                        <li><i class="bx bx-check"></i> Entretien de la piscine inclus</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <div class="footer-content">
+                <p>&copy; 2025 BonPlan Tunisie. Tous droits réservés.</p>
+                <ul>
+                    <li><a href="#">Politique de confidentialité</a></li>
+                    <li><a href="#">Conditions d'utilisation</a></li>
+                    <li><a href="#">Contactez-nous</a></li>
+                </ul>
+            </div>
+        </footer>
+</body>
+</html>
+
+
+<script>
+        function myMenuFunction() {
+            var i = document.getElementById("navMenu");
+            if(i.className === "nav-menu") {
+                i.className += " responsive";
+            } else {
+                i.className = "nav-menu";
+            }
+        }
+
+        // Add fade-in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+        
+        // Observe all gallery images
+        document.querySelectorAll('.property-gallery img').forEach(img => {
+            observer.observe(img);
+        });
+    </script>

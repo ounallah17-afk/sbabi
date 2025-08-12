@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BonPlan Tunisie - Qui sommes-nous?</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="wrapper">
+        <nav class="nav">
+            <div class="nav-logo">
+                <p>BonPlan Tunisie</p>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="Acceuil.html" class="link">Acceuil</a></li>
+                    <li><a href="sejours.html" class="link">Séjour en Tunisie</a></li>
+                    <li><a href="plan.html" class="link">Plan</a></li>
+                    <li><a href="qui.html" class="link active">Qui sommes-nous?</a></li>
+                </ul>
+            </div>
+            <div class="nav-button">
+                <button class="btn white-btn" id="loginBtn" onclick="login()">Sign In</button>
+                <button class="btn" id="registerBtn" onclick="register()">Sign Up</button>
+            </div>
+            <div class="nav-menu-btn">
+                <i class="bx bx-menu" onclick="myMenuFunction()" aria-label="Toggle Menu"></i>
+            </div>
+        </nav>
+
+        <div class="hero-content fade-in">
+            <h1>Qui sommes-nous?</h1>
+            <p>Nous sommes une équipe passionnée et dédiée à vous offrir les meilleures expériences de voyage en Tunisie. Découvrez notre histoire, notre mission et notre engagement envers l'excellence.</p>
+            <a href="sejours.html" class="btn">Découvrir nos séjours</a>
+        </div>
+
+         <footer>
+            <div class="footer-content">
+                <p>&copy; 2025 BonPlan Tunisie. Tous droits réservés.</p>
+                <ul>
+                    <li><a href="#">Politique de confidentialité</a></li>
+                    <li><a href="#">Conditions d'utilisation</a></li>
+                    <li><a href="#">Contactez-nous</a></li>
+                </ul>
+            </div>
+        </footer>
+</div>
+
+
+
+    <script>
+        function myMenuFunction() {
+            var i = document.getElementById("navMenu");
+
+            if(i.className === "nav-menu") {
+                i.className += " responsive";
+            } else {
+                i.className = "nav-menu";
+            }
+        }
+
+        // Ajoutez ici vos autres scripts JavaScript
+    </script>
+</body>
+</html>

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BonPlan Tunisie - Dar Omi Zarzis</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="main.css">
+    <style>
+        /* ONLY NEW STYLES - NO DUPLICATES */
+        
+        /* Hero section for accommodation page */
+        .accommodation-hero {
+            width: 100%;
+            height: 70vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('Dar omi Zarzis.jpg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        .accommodation-hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .accommodation-hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            max-width: 600px;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Section styles */
+        .accommodation-section {
+            padding: 4rem 0;
+            background: #f8f9fa;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #333;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .section-description {
+            text-align: center;
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 3rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Enhanced grid layout */
+        .rooms-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        /* Enhanced room card - extends existing .room-card */
+        .room-card.enhanced {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            border: 1px solid #e0e0e0;
+            width: auto;
+            padding: 0;
+        }
+
+        .room-card.enhanced:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+
+        .room-image-container {
+            height: 250px;
+            overflow: hidden;
+        }
+
+        .room-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .room-card.enhanced:hover .room-image {
+            transform: scale(1.05);
+        }
+
+        .room-content {
+            padding: 1.5rem;
+        }
+
+        .room-title {
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 0.8rem;
+            color: #333;
+        }
+
+        .room-description {
+            color: #666;
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .room-price {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #007bff;
+            margin-bottom: 1rem;
+        }
+
+        /* Breakfast section */
+        .breakfast-section {
+            padding: 4rem 0;
+            background: white;
+        }
+
+        .breakfast-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            margin-top: 2rem;
+        }
+
+        .breakfast-image img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .breakfast-text p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        /* Mobile responsive */
+        @media (max-width: 768px) {
+            .accommodation-hero-content h1 {
+                font-size: 2.5rem;
+            }
+
+            .accommodation-hero-content p {
+                font-size: 1rem;
+            }
+
+            .rooms-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .breakfast-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .breakfast-image img {
+                height: 300px;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .container {
+                padding: 0 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <nav class="nav">
+            <div class="nav-logo">
+                <p>BonPlan Tunisie</p>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="Acceuil.html" class="link">Acceuil</a></li>
+                    <li><a href="sejours.html" class="link active">Séjour en Tunisie</a></li>
+                    <li><a href="plan.html" class="link">Plan</a></li>
+                    <li><a href="qui.html" class="link">Qui sommes-nous?</a></li>
+                </ul>
+            </div>
+            <div class="nav-button">
+                <button class="btn white-btn" id="loginBtn">Sign In</button>
+                <button class="btn" id="registerBtn">Sign Up</button>
+            </div>
+            <div class="nav-menu-btn">
+                <i class="bx bx-menu" onclick="myMenuFunction()"></i>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="accommodation-hero">
+            <div class="accommodation-hero-content">
+                <h1>Dar Omi Zarzis</h1>
+                <p>Découvrez l'authenticité tunisienne dans notre maison d'hôtes traditionnelle. Une expérience unique alliant confort moderne et charme méditerranéen.</p>
+                <a href="#chambres" class="btn">Voir les Chambres</a>
+            </div>
+        </section>
+
+        <!-- Rooms Section -->
+        <section id="chambres" class="accommodation-section">
+            <div class="container">
+                <h2 class="section-title">Nos Chambres</h2>
+                <p class="section-description">Chaque chambre est unique et décorée avec soin pour vous offrir un séjour inoubliable dans un cadre authentique tunisien.</p>
+                
+                <div class="rooms-grid">
+                    <div class="room-card enhanced">
+                        <div class="room-image-container">
+                            <img src="trad.jpg" alt="Chambre Traditionnelle" class="room-image">
+                        </div>
+                        <div class="room-content">
+                            <h3 class="room-title">Chambre Traditionnelle</h3>
+                            <p class="room-description">Chambre authentique avec décoration traditionnelle tunisienne, climatisation et salle de bain privée.</p>
+                            <div class="room-price">300DT / nuit</div>
+                            <button class="book-button">Réserver</button>
+                        </div>
+                    </div>
+
+                    <div class="room-card enhanced">
+                        <div class="room-image-container">
+                            <img src="DarOMMI-Zarzis-1024x654.png" alt="Chambre Méditerranée" class="room-image">
+                        </div>
+                        <div class="room-content">
+                            <h3 class="room-title">Chambre Méditerranée</h3>
+                            <p class="room-description">Chambre spacieuse avec vue sur la mer, balcon privé et mobilier artisanal local.</p>
+                            <div class="room-price">420DT / nuit</div>
+                            <button class="book-button">Réserver</button>
+                        </div>
+                    </div>
+
+                    <div class="room-card enhanced">
+                        <div class="room-image-container">
+                            <img src="familiale.PNG" alt="Suite Familiale" class="room-image">
+                        </div>
+                        <div class="room-content">
+                            <h3 class="room-title">Suite Familiale</h3>
+                            <p class="room-description">Suite spacieuse pour 4 personnes avec salon séparé et terrasse panoramique.</p>
+                            <div class="room-price">650DT / nuit</div>
+                            <button class="book-button">Réserver</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Breakfast Section -->
+        <section class="breakfast-section">
+            <div class="container">
+                <h2 class="section-title">Petit-déjeuner tunisien</h2>
+                <div class="breakfast-content">
+                    <div class="breakfast-image">
+                        <img src="petit dej.png" alt="Petit-déjeuner tunisien">
+                    </div>
+                    <div class="breakfast-text">
+                        <p>Commencez votre journée avec un délicieux petit-déjeuner préparé avec amour selon les traditions locales. Dégustez des spécialités tunisiennes authentiques sur notre terrasse avec vue panoramique.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-content">
+                <p>&copy; 2025 BonPlan Tunisie. Tous droits réservés.</p>
+                <ul>
+                    <li><a href="#">Politique de confidentialité</a></li>
+                    <li><a href="#">Conditions d'utilisation</a></li>
+                    <li><a href="#">Contactez-nous</a></li>
+                </ul>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        function myMenuFunction() {
+            var i = document.getElementById("navMenu");
+            if(i.className === "nav-menu") {
+                i.className += " responsive";
+            } else {
+                i.className = "nav-menu";
+            }
+        }
+    </script>
+</body>
+</html>
